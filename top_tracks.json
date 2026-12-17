@@ -1,0 +1,75 @@
+{
+  "updated_at": "December 17, 2026",
+  "tracks": [
+    {
+      "title": "stupid song",
+      "artist": "Olivia Rodrigo",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2736949b83f85d782b21ce70583",
+      "spotify_url": "https://open.spotify.com/track/49j6SvuvWfbEKZKzsHCdLJ",
+      "apple_music_url": "https://music.apple.com/us/album/stupid-song/1889992111?i=1889992115&uo=4"
+    },
+    {
+      "title": "Juju (feat. Paul Cornish)",
+      "artist": "Devin Daniels, Julien Knowles, Paul Cornish",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2730f6a7f4971ca94d459431142",
+      "spotify_url": "https://open.spotify.com/track/79FvtXRB87Lyy2lZy0cer3",
+      "apple_music_url": "https://music.apple.com/us/album/juju-feat-paul-cornish/6827630482?i=6827630493&uo=4"
+    },
+    {
+      "title": "It All Fell in the River - Live at Carnegie Hall",
+      "artist": "Cameron Winter",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2739f7045289e0dc19f1d45aa5d",
+      "spotify_url": "https://open.spotify.com/track/6QoOy0hBf3GnUyZiEVCHol",
+      "apple_music_url": "https://music.apple.com/us/album/it-all-fell-in-the-river-live-at-carnegie-hall/6801645193?i=6801645408&uo=4"
+    },
+    {
+      "title": "The Promise",
+      "artist": "Sturgill Simpson",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2737ba9c4484bce0243082eaee7",
+      "spotify_url": "https://open.spotify.com/track/2dU4GdjgWcAZCUzMtAlqQm",
+      "apple_music_url": "https://music.apple.com/us/album/the-promise/1887707089?i=1887707100&uo=4"
+    },
+    {
+      "title": "Sugar, We're Goin Down",
+      "artist": "Fall Out Boy",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273221e68c325cfc3821a2a6939",
+      "spotify_url": "https://open.spotify.com/track/29g8TANm3twLJM2oFw90uI",
+      "apple_music_url": "https://music.apple.com/us/album/sugar-were-goin-down/1440748840?i=1440749374&uo=4"
+    },
+    {
+      "title": "Jake's Piano - Long Island",
+      "artist": "Zach Bryan",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2733bd1de7368f5f1efd1d787b3",
+      "spotify_url": "https://open.spotify.com/track/2pUYbyOIOSfDfsnCR3KceZ",
+      "apple_music_url": "https://music.apple.com/us/album/jakes-piano-long-island/1703216858?i=1703217502&uo=4"
+    },
+    {
+      "title": "Semi-Charmed Life",
+      "artist": "Third Eye Blind",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2730c12ef918102b8d303dc9e9b",
+      "spotify_url": "https://open.spotify.com/track/42et6fnHCw1HIPSrdPprMl",
+      "apple_music_url": "https://music.apple.com/us/album/semi-charmed-life/164394621?i=164394654&uo=4"
+    },
+    {
+      "title": "Quasimado",
+      "artist": "Charlie Parker",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b27355b7035967865240196d5efe",
+      "spotify_url": "https://open.spotify.com/track/70l6F465AWkM1avEv72Msg",
+      "apple_music_url": "https://music.apple.com/us/album/quasimado/1518867397?i=1518868869&uo=4"
+    },
+    {
+      "title": "Welcome to Paradise",
+      "artist": "Green Day",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273049c39341b1507e384524a4f",
+      "spotify_url": "https://open.spotify.com/track/1KwLkEciNp3e9Vvdt5IBeV",
+      "apple_music_url": "https://music.apple.com/us/album/welcome-to-paradise/1160081985?i=1160082104&uo=4"
+    },
+    {
+      "title": "Drops of Jupiter (Tell Me)",
+      "artist": "Train",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2731a0278d4109c0f974821aa33",
+      "spotify_url": "https://open.spotify.com/track/2hKdd3qO7cWr2Jo0Bcs0MA",
+      "apple_music_url": "https://music.apple.com/us/album/drops-of-jupiter-tell-me/311629490?i=311629509&uo=4"
+    }
+  ]
+}
