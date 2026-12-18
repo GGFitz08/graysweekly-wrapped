@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gray’s Weekly Wrapped</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #f6f1e7;            /* Warm off-white / retro paper */
+      --surface: #fbf8f2;       /* Slightly brighter card surface */
+      --surface-hover: #f0e8da; /* Warm hover state */
+      --ink: #252924;           /* Deep charcoal-olive text */
+      --muted: #676e65;         /* Muted warm gray-green text */
+      --sage: #6b8f71;          /* Sage green accent */
+      --sage-soft: rgba(107, 143, 113, 0.16);
+      --rust: #c45d3b;          /* Rust accent */
+      --rust-soft: rgba(196, 93, 59, 0.14);
+      --border: #dfd5c5;        /* Subtle retro border */
+      --radius: 12px;
+      --display-font: "Fraunces", Georgia, serif;
+      --body-font: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 90% 8%, rgba(196, 93, 59, 0.09), transparent 36%),
+        radial-gradient(circle at 8% 85%, rgba(107, 143, 113, 0.12), transparent 40%);
+      color: var(--ink);
+      font-family: var(--body-font);
+      min-height: 100vh;
+      padding: 48px 20px 64px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 680px;
+    }
+
+    header {
+      padding-bottom: 24px;
+      margin-bottom: 28px;
+      border-bottom: 2px solid var(--border);
+    }
+
+    .tag-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .pill {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .pill-sage {
+      background: var(--sage-soft);
+      color: #46664c;
+      border: 1px solid rgba(107, 143, 113, 0.35);
+    }
+
+    .pill-rust {
+      background: var(--rust-soft);
+      color: var(--rust);
+      border: 1px solid rgba(196, 93, 59, 0.3);
+    }
+
+    h1 {
+      font-family: var(--display-font);
+      font-size: clamp(2rem, 5vw, 2.75rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      color: var(--ink);
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.96rem;
+      margin-top: 10px;
+      line-height: 1.5;
+    }
+
+    .track-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .track-card {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 14px 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--sage);
+      border-radius: var(--radius);
+      text-decoration: none;
+      color: inherit;
+      box-shadow: 0 2px 0 var(--border);
+      transition: transform 0.15s ease, background-color 0.15s ease, border-left-color 0.15s ease;
+    }
+
+    .track-card:hover {
+      background: var(--surface-hover);
+      border-left-color: var(--rust);
+      transform: translateY(-2px);
+    }
+
+    .rank {
+      font-family: var(--display-font);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--rust);
+      width: 28px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+
+    .track-info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .track-name {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--ink);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .track-meta {
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin-top: 3px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .plays-badge {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: #46664c;
+      background: var(--sage-soft);
+      border: 1px solid rgba(107, 143, 113, 0.3);
+      padding: 5px 10px;
+      border-radius: 999px;
+      flex-shrink: 0;
+    }
+
+    .empty {
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      text-align: center;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="tag-row">
+        <span class="pill pill-sage">Past 7 Days</span>
+        <span class="pill pill-rust">Retro Rotation</span>
+      </div>
+      <h1>Gray’s Weekly Wrapped</h1>
+      <p class="subtitle">Tracks from my rotation over the last week, refreshed automatically via GitHub Actions.</p>
+    </header>
+
+    <section id="track-list" class="track-list" aria-live="polite">
+      <div class="empty">Loading tracks…</div>
+    </section>
+
+    <footer>Gray’s Weekly Wrapped · Off-white, sage &amp; rust edition</footer>
+  </main>
+
+  <script>
+    // Update this if you renamed your JSON file (for example, "recent_tracks.json")
+    const DATA_FILE = "./top_tracks.json";
+
+    async function loadTracks() {
+      const listEl = document.getElementById("track-list");
+      try {
+        const res = await fetch(`${DATA_FILE}?t=${Date.now()}`);
+        if (!res.ok) throw new Error("Failed to load data");
+        const tracks = await res.json();
+
+        if (!Array.isArray(tracks) || tracks.length === 0) {
+          listEl.innerHTML = `<div class="empty">No tracks yet — run the GitHub Action once to generate your list.</div>`;
+          return;
+        }
+
+        listEl.innerHTML = tracks.map((track, idx) => {
+          const title = track.name || track.title || "Untitled Track";
+          const artists = Array.isArray(track.artists)
+            ? track.artists.join(", ")
+            : (track.artist || "");
+          const plays = track.plays
+            ? `<span class="plays-badge">${track.plays} ${track.plays === 1 ? "play" : "plays"}</span>`
+            : "";
+          const href = track.url || "#";
+
+          return `
+            <a class="track-card" href="${href}" target="_blank" rel="noopener noreferrer">
+              <div class="rank">${idx + 1}</div>
+              <div class="track-info">
+                <div class="track-name">${title}</div>
+                <div class="track-meta">${artists}${track.album ? ` · ${track.album}` : ""}</div>
+              </div>
+              ${plays}
+            </a>
+          `;
+        }).join("");
+      } catch (err) {
+        listEl.innerHTML = `<div class="empty">Couldn’t load tracks right now. Make sure <code>${DATA_FILE}</code> exists in the repository.</div>`;
+      }
+    }
+
+    loadTracks();
+  </script>
+</body>
+</html>
