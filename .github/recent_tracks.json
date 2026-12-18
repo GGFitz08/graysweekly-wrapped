@@ -1,0 +1,78 @@
+import os
+from datetime import datetime, timedelta, timezone
+import requests
+
+CLIENT_ID = os.environ["SPOTIFY_CLIENT_ID"]
+CLIENT_SECRET = os.environ["SPOTIFY_CLIENT_SECRET"]
+REFRESH_TOKEN = os.environ["SPOTIFY_REFRESH_TOKEN"]
+
+
+def get_access_token() -> str:
+    resp = requests.post(
+        "https://accounts.spotify.com/api/token",
+        data={
+            "grant_type": "refresh_token",
+            "refresh_token": REFRESH_TOKEN,
+        },
+        auth=(CLIENT_ID, CLIENT_SECRET),
+        timeout=15,
+    )
+    resp.raise_for_status()
+    return resp.json()["access_token"]
+
+
+def get_last_7_days_tracks(access_token: str, limit: int = 10) -> list[dict]:
+    resp = requests.get(
+        "https://api.spotify.com/v1/me/player/recently-played",
+        headers={"Authorization": f"Bearer {access_token}"},
+        params={"limit": 50},
+        timeout=15,
+    )
+    resp.raise_for_status()
+    items = resp.json().get("items", [])
+
+    cutoff = datetime.now(timezone.utc) - timedelta(days=7)
+    counts: dict[str, dict] = {}
+
+    for item in items:
+        played_at_str = item.get("played_at")
+        track = item.get("track")
+        if not played_at_str or not track:
+            continue
+
+        played_at = datetime.fromisoformat(played_at_str.replace("Z", "+00:00"))
+        if played_at < cutoff:
+            continue
+
+        track_id = track["id"]
+        if track_id not in counts:
+            counts[track_id] = {
+                "id": track_id,
+                "name": track["name"],
+                "artists": [a["name"] for a in track.get("artists", [])],
+                "album": track.get("album", {}).get("name"),
+                "url": track.get("external_urls", {}).get("spotify"),
+                "plays": 0,
+                "last_played": played_at_str,
+            }
+        counts[track_id]["plays"] += 1
+        if played_at_str > counts[track_id]["last_played"]:
+            counts[track_id]["last_played"] = played_at_str
+
+    ranked = sorted(
+        counts.values(),
+        key=lambda x: (-x["plays"], x["last_played"]),
+    )
+    return ranked[:limit]
+
+
+def main() -> None:
+    token = get_access_token()
+    tracks = get_last_7_days_tracks(token, limit=10)
+    with open("top_tracks.json", "w", encoding="utf-8") as f:
+        import json
+        json.dump(tracks, f, indent=2)
+
+
+if __name__ == "__main__":
+    main()
