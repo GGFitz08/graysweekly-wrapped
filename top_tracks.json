@@ -1,5 +1,5 @@
 {
-  "updated_at": "December 18, 2026",
+  "updated_at": "December 19, 2026",
   "tracks": [
     {
       "title": "stupid song",
@@ -30,25 +30,11 @@
       "apple_music_url": "https://music.apple.com/us/album/the-promise/1887707089?i=1887707100&uo=4"
     },
     {
-      "title": "Sugar, We're Goin Down",
-      "artist": "Fall Out Boy",
-      "album_art": "https://i.scdn.co/image/ab67616d0000b273221e68c325cfc3821a2a6939",
-      "spotify_url": "https://open.spotify.com/track/29g8TANm3twLJM2oFw90uI",
-      "apple_music_url": "https://music.apple.com/us/album/sugar-were-goin-down/1440748840?i=1440749374&uo=4"
-    },
-    {
       "title": "Jake's Piano - Long Island",
       "artist": "Zach Bryan",
       "album_art": "https://i.scdn.co/image/ab67616d0000b2733bd1de7368f5f1efd1d787b3",
       "spotify_url": "https://open.spotify.com/track/2pUYbyOIOSfDfsnCR3KceZ",
       "apple_music_url": "https://music.apple.com/us/album/jakes-piano-long-island/1703216858?i=1703217502&uo=4"
-    },
-    {
-      "title": "Semi-Charmed Life",
-      "artist": "Third Eye Blind",
-      "album_art": "https://i.scdn.co/image/ab67616d0000b2730c12ef918102b8d303dc9e9b",
-      "spotify_url": "https://open.spotify.com/track/42et6fnHCw1HIPSrdPprMl",
-      "apple_music_url": "https://music.apple.com/us/album/semi-charmed-life/164394621?i=164394654&uo=4"
     },
     {
       "title": "Quasimado",
@@ -65,11 +51,25 @@
       "apple_music_url": "https://music.apple.com/us/album/welcome-to-paradise/1160081985?i=1160082104&uo=4"
     },
     {
+      "title": "Sugar, We're Goin Down",
+      "artist": "Fall Out Boy",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273221e68c325cfc3821a2a6939",
+      "spotify_url": "https://open.spotify.com/track/29g8TANm3twLJM2oFw90uI",
+      "apple_music_url": "https://music.apple.com/us/album/sugar-were-goin-down/1440748840?i=1440749374&uo=4"
+    },
+    {
       "title": "Drops of Jupiter (Tell Me)",
       "artist": "Train",
       "album_art": "https://i.scdn.co/image/ab67616d0000b2731a0278d4109c0f974821aa33",
       "spotify_url": "https://open.spotify.com/track/2hKdd3qO7cWr2Jo0Bcs0MA",
       "apple_music_url": "https://music.apple.com/us/album/drops-of-jupiter-tell-me/311629490?i=311629509&uo=4"
+    },
+    {
+      "title": "Semi-Charmed Life",
+      "artist": "Third Eye Blind",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2730c12ef918102b8d303dc9e9b",
+      "spotify_url": "https://open.spotify.com/track/42et6fnHCw1HIPSrdPprMl",
+      "apple_music_url": "https://music.apple.com/us/album/semi-charmed-life/164394621?i=164394654&uo=4"
     }
   ]
 }
