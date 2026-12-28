@@ -1,5 +1,5 @@
 {
-  "updated_at": "December 21, 2026",
+  "updated_at": "December 28, 2026",
   "tracks": [
     {
       "title": "stupid song",
@@ -9,11 +9,25 @@
       "apple_music_url": "https://music.apple.com/us/album/stupid-song/1889992111?i=1889992115&uo=4"
     },
     {
+      "title": "Could It Be Magic",
+      "artist": "Gabrielle Cavassa, Joshua Redman, Paul Cornish",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734e2d02cac1c9ca62fb71e65c",
+      "spotify_url": "https://open.spotify.com/track/4XN0rfXkP5DgaYvMAmt1uY",
+      "apple_music_url": "https://music.apple.com/us/album/could-it-be-magic-feat-joshua-redman-paul-cornish/1871668983?i=1871668995&uo=4"
+    },
+    {
       "title": "Juju (feat. Paul Cornish)",
       "artist": "Devin Daniels, Julien Knowles, Paul Cornish",
       "album_art": "https://i.scdn.co/image/ab67616d0000b2730f6a7f4971ca94d459431142",
       "spotify_url": "https://open.spotify.com/track/79FvtXRB87Lyy2lZy0cer3",
       "apple_music_url": "https://music.apple.com/us/album/juju-feat-paul-cornish/6827630482?i=6827630493&uo=4"
+    },
+    {
+      "title": "ETERNAL - Live",
+      "artist": "Immanuel Wilkins",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273f6e1c577bd3b4e0e5f088e1c",
+      "spotify_url": "https://open.spotify.com/track/0JYzzae0aLUmogUGU0mB2p",
+      "apple_music_url": "https://music.apple.com/us/album/eternal-live/1872550960?i=1872550966&uo=4"
     },
     {
       "title": "Drops of Jupiter (Tell Me)",
@@ -23,11 +37,11 @@
       "apple_music_url": "https://music.apple.com/us/album/drops-of-jupiter-tell-me-live-at-royal-albert-hall/1757742488?i=1757742610&uo=4"
     },
     {
-      "title": "All These Things That I've Done",
-      "artist": "The Killers",
-      "album_art": "https://i.scdn.co/image/ab67616d0000b273ccdddd46119a4ff53eaf1f5d",
-      "spotify_url": "https://open.spotify.com/track/5vollujufHY0jMZxx77VWr",
-      "apple_music_url": "https://music.apple.com/us/album/all-these-things-that-ive-done/1526194184?i=1526194197&uo=4"
+      "title": "COMPOSITION II - Live",
+      "artist": "Immanuel Wilkins",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273f6e1c577bd3b4e0e5f088e1c",
+      "spotify_url": "https://open.spotify.com/track/0QrmPhI7fKLrE8PFsRQmRg",
+      "apple_music_url": "https://music.apple.com/us/album/composition-ii-live/1872550960?i=1872550964&uo=4"
     },
     {
       "title": "Quasimado",
@@ -37,39 +51,25 @@
       "apple_music_url": "https://music.apple.com/us/album/quasimado/1518867397?i=1518868869&uo=4"
     },
     {
+      "title": "WARRIORS - Live",
+      "artist": "Immanuel Wilkins",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273f6e1c577bd3b4e0e5f088e1c",
+      "spotify_url": "https://open.spotify.com/track/3jeyzvlcX206pkBTM39Yqw",
+      "apple_music_url": "https://music.apple.com/us/album/warriors-live/1872550960?i=1872550961&uo=4"
+    },
+    {
+      "title": "I'm Glad You're Mine - Live At The Jazz Cafe, London/1995",
+      "artist": "D'Angelo",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2730700e967580cf84335431e05",
+      "spotify_url": "https://open.spotify.com/track/1DyJRI8mQcIQ6veATvHY3S",
+      "apple_music_url": "https://music.apple.com/us/album/im-glad-youre-mine-live-at-the-jazz-cafe-london-1995/1443124407?i=1443125195&uo=4"
+    },
+    {
       "title": "Welcome to Paradise",
       "artist": "Green Day",
       "album_art": "https://i.scdn.co/image/ab67616d0000b273049c39341b1507e384524a4f",
       "spotify_url": "https://open.spotify.com/track/1KwLkEciNp3e9Vvdt5IBeV",
       "apple_music_url": "https://music.apple.com/us/album/welcome-to-paradise/1160081985?i=1160082104&uo=4"
-    },
-    {
-      "title": "Jake's Piano - Long Island",
-      "artist": "Zach Bryan",
-      "album_art": "https://i.scdn.co/image/ab67616d0000b2733bd1de7368f5f1efd1d787b3",
-      "spotify_url": "https://open.spotify.com/track/2pUYbyOIOSfDfsnCR3KceZ",
-      "apple_music_url": "https://music.apple.com/us/album/jakes-piano-long-island/1703216858?i=1703217502&uo=4"
-    },
-    {
-      "title": "honeybee",
-      "artist": "Olivia Rodrigo",
-      "album_art": "https://i.scdn.co/image/ab67616d0000b2736949b83f85d782b21ce70583",
-      "spotify_url": "https://open.spotify.com/track/4kX7xkopoXZCfE1D6fNwl2",
-      "apple_music_url": "https://music.apple.com/us/album/honeybee/1889992111?i=1889992116&uo=4"
-    },
-    {
-      "title": "It All Fell in the River - Live at Carnegie Hall",
-      "artist": "Cameron Winter",
-      "album_art": "https://i.scdn.co/image/ab67616d0000b2739f7045289e0dc19f1d45aa5d",
-      "spotify_url": "https://open.spotify.com/track/6QoOy0hBf3GnUyZiEVCHol",
-      "apple_music_url": "https://music.apple.com/us/album/it-all-fell-in-the-river-live-at-carnegie-hall/6801645193?i=6801645408&uo=4"
-    },
-    {
-      "title": "Plastic 100\u00b0C",
-      "artist": "Sampha",
-      "album_art": "https://i.scdn.co/image/ab67616d0000b273ab6b9fb78a5506e4b4d40429",
-      "spotify_url": "https://open.spotify.com/track/7MOgLN4PHcXhhTZLchodnC",
-      "apple_music_url": "https://music.apple.com/us/album/plastic-100-c/1138217713?i=1138217728&uo=4"
     }
   ]
 }
