@@ -1,8 +1,8 @@
 import base64
+from datetime import datetime, timedelta, timezone
 import json
 import os
 import urllib.parse
-from datetime import datetime, timezone
 import requests
 
 CLIENT_ID = os.environ["SPOTIFY_CLIENT_ID"]
@@ -42,16 +42,46 @@ def get_apple_music_url(title, artist):
 def main():
     token = get_access_token()
     resp = requests.get(
-        "https://api.spotify.com/v1/me/top/tracks",
+        "https://api.spotify.com/v1/me/player/recently-played",
         headers={"Authorization": f"Bearer {token}"},
-        params={"time_range": "short_term", "limit": 10},
+        params={"limit": 50},
         timeout=15,
     )
     resp.raise_for_status()
     items = resp.json().get("items", [])
 
+    cutoff = datetime.now(timezone.utc) - timedelta(days=7)
+    counts = {}
+
+    for entry in items:
+        played_at_str = entry.get("played_at")
+        track = entry.get("track")
+        if not played_at_str or not track:
+            continue
+
+        played_at = datetime.fromisoformat(played_at_str.replace("Z", "+00:00"))
+        if played_at < cutoff:
+            continue
+
+        track_id = track["id"]
+        if track_id not in counts:
+            counts[track_id] = {
+                "track": track,
+                "plays": 0,
+                "last_played": played_at_str,
+            }
+        counts[track_id]["plays"] += 1
+        if played_at_str > counts[track_id]["last_played"]:
+            counts[track_id]["last_played"] = played_at_str
+
+    ranked = sorted(
+        counts.values(),
+        key=lambda x: (-x["plays"], x["last_played"]),
+    )[:10]
+
     tracks = []
-    for item in items:
+    for row in ranked:
+        item = row["track"]
         title = item["name"]
         artists = ", ".join(a["name"] for a in item["artists"])
         album_art = item["album"]["images"][0]["url"] if item["album"]["images"] else ""
